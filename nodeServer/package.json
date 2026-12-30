@@ -4,11 +4,11 @@
   "description": "This is a node server for our iChat application",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js"
   },
   "author": "Anish",
   "license": "ISC",
   "dependencies": {
-    "socket.io": "^4.4.1"
+    "socket.io": "^4.8.4"
   }
 }
